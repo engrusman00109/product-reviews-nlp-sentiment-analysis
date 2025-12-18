@@ -119,10 +119,8 @@ To run the script, navigate to the `analysis` directory and execute:
 ```bash
 python3 run_models.py
 ```
-## Muhammad Usman Akram
-### musman00109@gmail.com 
+
 This will generate classification reports and scores for the Bayes models, displaying them in the standard output. Make sure you have the required models and validation data available before running this script.
 
-## ⚠️ Spark Warning
-
-Running Spark jobs requires significant memory and may not be suitable for machines with limited resources. If you are an SFU student, faculty member, or staff, consider using CSIL if you wish to run Spark jobs. Otherwise, you can choose the Pandas option for data processing.
+## Muhammad Usman Akram
+### musman00109@gmail.com 
