@@ -1,10 +1,9 @@
-# Sentiment Unleashed: Amazon Reviews NLP Analysis 🚀
+# Sentiment  Amazon Reviews NLP Analysis 
 
 Welcome to the exciting journey of unraveling sentiments hidden within Amazon reviews! This project leverages the power of natural language processing (NLP) to categorize sentiments as positive, negative, or neutral across various product categories.
 
-## 🧰 What's Inside the Box?
 
-### Data Processing 🔄
+### Data Processing 
 
 Utilize PySpark or Pandas to clean, transform, and prepare the Amazon reviews data. Explore the magic in:
 - `processing/process_amazon_reviews_pandas.py`
@@ -23,7 +22,6 @@ Explore the NLP techniques used:
 - Text Cleaning: Lowercasing, HTML unescaping, punctuation removal
 - Sentiment Analysis: Vader Sentiment library
 
-## 🚀 Get Started
 
 ### Recommended: Download Preprocessed Data and Models 📥
 
@@ -51,7 +49,7 @@ Make sure you are in the root directory of the project when running these comman
 
 Now you're ready to continue with the setup process, as outlined in the sections below!
 
-### Automatic Setup 🎩✨
+### Automatic Setup 
 
 1. Clone the repository.
 2. Navigate to the root directory of the project.
@@ -61,7 +59,7 @@ Now you're ready to continue with the setup process, as outlined in the sections
 ./scripts/setup.sh
 ```
 
-### Manual Exploration 🧐
+### Manual Exploration 
 
 If you prefer to explore manually, you'll need to set some environment variables. Here's the default `.env` skeleton:
 
@@ -121,7 +119,8 @@ To run the script, navigate to the `analysis` directory and execute:
 ```bash
 python3 run_models.py
 ```
-
+## Muhammad Usman Akram
+### musman00109@gmail.com 
 This will generate classification reports and scores for the Bayes models, displaying them in the standard output. Make sure you have the required models and validation data available before running this script.
 
 ## ⚠️ Spark Warning
